@@ -1,6 +1,6 @@
 # Technical Documentation: Constellation
 
-Comprehensive technical reference for developers working with Constellation. For a user-facing guide see [README.md](README.md); for a higher-level architectural overview see [ARCHITECTURE.md](ARCHITECTURE.md).
+Comprehensive technical reference for developers working with Constellation. For a user-facing guide see [README.md](README.md); for a higher-level architectural overview see [ARCHITECTURE.md](ARCHITECTURE.md). To see the changelog of items, see [CHANGELOG.md](CHANGELOG.md)
 
 ---
 
